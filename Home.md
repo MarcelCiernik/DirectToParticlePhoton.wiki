@@ -2,5 +2,5 @@
 
 DirectToParticlePhoton is an open source software for Particle [Photon](https://www.particle.io/products/hardware/photon-wifi-dev-kit) which allows to connect this device off line.
 
-![sfd](f:\Temp\pbuild\Screenshot_20180205-142924.png )
+![DirectToParticle](DirectToParticlePhoton/Screenshot_20180205-142924.png)
 
