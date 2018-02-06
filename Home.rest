@@ -16,6 +16,8 @@ DirectToParticlePhoton is an open source software for Particle [Photon](https://
 The source code ca
 The advantage of this application is that it can work offline (with no internet connection available.)
 
+For further information about Particle Photon here:https://docs.particle.io/datasheets/photon-(wifi)/photon-datasheet/
 
-"GitHub":https://github.com/
+The software for Particle Photon can be build in mulitple ways, but this ample uses Eclipse as the IDE.
+
 
