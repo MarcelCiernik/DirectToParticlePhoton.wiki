@@ -14,7 +14,8 @@ DirectToParticlePhoton is an open source software for Particle [Photon](https://
 -Setting BaudRage
 
 
-The 
+The advantage of this application is that it can work offline (with no internet connection available.)
+
 
 
 
