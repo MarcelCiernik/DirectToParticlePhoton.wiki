@@ -1,23 +1,19 @@
-# Welcome to the DirectToParticlePhoton wiki!
+# DirectToParticlePhoton
+DirectToParticlePhoton is an open source software for Particle. It allows to connect Particle Photon wirelessly without necessity to use internet, from Android device, IOs Device or Microsoft mobile device. 
 
-DirectToParticlePhoton is an open source software for Particle [Photon](https://www.particle.io/products/hardware/photon-wifi-dev-kit) which allows to connect this device off line.
+Its major functionality is to enable/disable all available pins (digital/analog) and allow to send/receive messages over RS232 protocol. 
 
-!https://raw.githubusercontent.com/MarcelCiernik/DirectToParticlePhoton/master/rsz_screenshot_20180205-142924.png
+<img src="https://raw.githubusercontent.com/MarcelCiernik/DirectToParticlePhoton/master/rsz_screenshot_20180205-142924.png" width="300">
 
+## Functional Pins:
 
-# _(the functionality:)_
+* Digital pins: D0..D7 Enable/Disable (green flashing indicates pin enabled)
+* Analog pins Pin A0..A5 set a value from 0..255 
+* RS232 – Send Receive message. 
+* RS203 baud Rate setting.
 
--controlling the digital outputs D1..D7
--controlling the analog outputs A1..A7 (setting values 0..255)
--Sending RS232 Messages
--Receiving RS232 Messages
--Setting BaudRage
-
-The source code ca
-The advantage of this application is that it can work offline (with no internet connection available.)
-
-For further information about Particle Photon here:https://docs.particle.io/datasheets/photon-(wifi)/photon-datasheet/
-
-The software for Particle Photon can be build in mulitple ways, but this ample uses Eclipse as the IDE.
+<img src="https://raw.githubusercontent.com/MarcelCiernik/DirectToParticlePhoton/master/Screenshot_20180207-132939.png" width="300">
 
 
+
+## Steps to Compile this applications
